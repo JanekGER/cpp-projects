@@ -1,0 +1,1 @@
+# Smal Projects to learn c++
