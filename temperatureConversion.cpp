@@ -6,27 +6,25 @@ int main(){
     char unit;
 
     std::cout << "************ Temperaute conversion ************";
-    std::cout << "Please enter temperature: ";
-    std::cin >> temp;
 
     std::cout << "Enter a unit (F or C): ";
     std::cin >> unit;
 
-    switch(unit){
-        case 'F':
-            temp = (temp - 32) / 1.8;
-            unit = 'C';
-            break;
-        case 'C':
-            temp = (temp * 1.8) + 32;
-            unit = 'F';
-            break;
-        default: 
-            std::cout << "No valid unit";
-            break;
+    if(unit == 'F' || unit == 'f'){
+        std::cout << "Enter a temperautre in Celsius: ";
+        std::cin >> temp;
+
+        temp = (temp * 1.8) + 32;
+        std::cout << "Temperature: " << temp << " F" << '\n';
+    } 
+    else if(unit == 'C' || unit == 'c'){
+        std::cout << "Enter a temperature in Fahrenheit: ";
+        std::cin >> temp;
+
+        temp = (temp - 32) / 1.8;
+        std::cout << "Temperature: " << temp << " C" << '\n';
     }
 
-    std::cout << temp << unit << '\n';
     std::cout << "*********************************************";
 
     return 0;
