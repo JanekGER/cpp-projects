@@ -7,10 +7,5 @@ int main(){
     std::cout << "Enter your number: ";
     std::cin >> a;
 
-    if((a % 2) == 1){
-        std::cout << "You'r number is odd!";
-    }
-    else{
-        std::cout << "You'r number is even!";
-    }
+    a % 2 == 0 ? std::cout << "Your number is even" : std::cout << "Your number is odd";
 }
