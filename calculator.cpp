@@ -7,15 +7,15 @@ int main(){
     double num2;
     double result;
 
-    std::cout << "*************** CALCULATOR ***************" <<'\n';
-
-    std::cout << "Enter an operator (+ - * /): ";
+    std::cout << "************* Calculator *************"<<'\n';
+    
+    std::cout << "Enter an operation (+ - * /): ";
     std::cin >> op;
 
-    std::cout << "Enter the first number: ";
+    std::cout << "Enter number 1: ";
     std::cin >> num1;
 
-    std::cout << "Enter the second number: ";
+    std::cout << "Enter number 2: ";
     std::cin >> num2;
 
     switch(op){
@@ -30,12 +30,11 @@ int main(){
             break;
         case '/':
             result = num1 / num2;
+            break;
         default:
-            std::cout << "That is not a vali operator.";
+            std::cout << "No valid operator!";
+            break;
     }
 
-    std::cout << num1 << " " << op << " " << num2 << " = " << result <<'\n';
-
-    std::cout << "******************************************";
-    return 0;
+    std::cout << "result: " << result;
 }
