@@ -24,6 +24,9 @@ int main(){
         temp = (temp - 32) / 1.8;
         std::cout << "Temperature: " << temp << " C" << '\n';
     }
+    else{
+        std::cout << "please enter only C or F";
+    }
 
     std::cout << "*********************************************";
 
