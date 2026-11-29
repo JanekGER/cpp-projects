@@ -5,30 +5,27 @@ int main(){
     double temp;
     char unit;
 
-    std::cout << "************ Temperaute conversion ************";
+    std::cout << "********** Temperature converter **********" << '\n';
+    
+    std::cout << "Enter the temperature: ";
+    std::cin >> temp;
 
     std::cout << "Enter a unit (F or C): ";
     std::cin >> unit;
 
-    if(unit == 'F' || unit == 'f'){
-        std::cout << "Enter a temperautre in Celsius: ";
-        std::cin >> temp;
-
-        temp = (temp * 1.8) + 32;
-        std::cout << "Temperature: " << temp << " F" << '\n';
-    } 
-    else if(unit == 'C' || unit == 'c'){
-        std::cout << "Enter a temperature in Fahrenheit: ";
-        std::cin >> temp;
-
+    if (unit == 'F'){
         temp = (temp - 32) / 1.8;
-        std::cout << "Temperature: " << temp << " C" << '\n';
+        std::cout << "Temperature: " << temp << "C";
     }
-    else{
-        std::cout << "please enter only C or F";
+    else if (unit == 'C'){
+        temp = temp * 1.8 + 32;
+        std::cout << "Temperature: " << temp << "F";
+    }
+    else {
+        std::cout << "Enter a valid unit (F or C)";
     }
 
-    std::cout << "*********************************************";
+    std::cout << "*******************************************" << '\n';
 
     return 0;
 }
