@@ -97,7 +97,7 @@ int main(){
                 calculator();
                 break;
             case 'C':
-                abort();
+                return 0;
             default:
                 //if the menuChoice is not valid it will repeat to ask for a new input
                 std::cout << "\nCHOOSE A VALID INPUT TO NAVIGATE!\n";
