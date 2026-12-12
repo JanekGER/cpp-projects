@@ -7,7 +7,7 @@ int main(){
     int num3;
 
     std::cout << "********** WELCHE ZAHL IST AM GROESTEN? **********\n";
-
+/*
     //alle drei Zahlen abfragen
     std::cout << "Zahl 1: ";
     std::cin >> num1;
@@ -32,5 +32,11 @@ int main(){
             std::cout << "Zahl 3 ist am groesten";
         }
     }
+*/
+
+    std::cout << (num1 > num2
+        ? (num1 > num3 ? "Zahl 1 ist am groesten" : "Zahl 3 ist am groesten")
+        : (num2 > num3 ? "Zahl 2 ist am groesten" : "Zahl 3 ist am groesten"))
+            << '\n';
     return 0;
 }
