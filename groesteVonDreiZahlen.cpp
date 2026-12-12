@@ -34,6 +34,7 @@ int main(){
     }
 */
 
+    //ausgegeben wird das, was vom ternary zurück kommt
     std::cout << (num1 > num2
         ? (num1 > num3 ? "Zahl 1 ist am groesten" : "Zahl 3 ist am groesten")
         : (num2 > num3 ? "Zahl 2 ist am groesten" : "Zahl 3 ist am groesten"))
