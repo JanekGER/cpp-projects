@@ -1,4 +1,5 @@
 #include <iostream>
+// includes function which can set a number of decimal places which allways get printed out on a double
 #include <iomanip>
 
 void showBalance(double balance);
@@ -52,7 +53,7 @@ int main(){
 }
 
 //SHOW BALANCE
-void showBalance(double balance){
+void showBalance(double balance){       //usage of <iomanip> by setting precision to 2
     std::cout << "Your balance is: $" << std::setprecision(2) << std::fixed << balance << '\n';
 }
 
