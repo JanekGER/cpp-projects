@@ -5,6 +5,8 @@ void showBalance(double balance);
 double deposit();
 double withdraw(double balance);
 
+
+//MAIN
 int main(){
 
     //set balance to 0
@@ -21,49 +23,63 @@ int main(){
         std::cout << "4 - Exit\n";
         std::cin >> choice;
 
+        //switch to navigate depending on user input
         switch(choice){
             case 1:
                 showBalance(balance);
                 break;
             case 2:
+                //balance will be updated by the deposit amount
                 balance += deposit();
                 showBalance(balance);
                 break;
             case 3:
+                //balance will be updated by the withdraw amountd
                 balance -= withdraw(balance );
                 showBalance(balance);
                 break;
             case 4:
+                //main() returns 0 -> programm ends
                 std::cout << "Thanks for visiting!";
                 return 0;
             default:
                 break;
         }
+    //menu gets looped, until the user exits
     } while (choice != 4);
 
     return 0;
 }
 
+//SHOW BALANCE
 void showBalance(double balance){
     std::cout << "Your balance is: $" << std::setprecision(2) << std::fixed << balance << '\n';
 }
+
+//DEPOSIT
 double deposit(){
     double depositAmount = 0;
 
+    //user inputs an amount to deposit
     std::cout << "Enter a balance to deposit: $";
     std::cin >> depositAmount;
     std::cout << "Great your balance is updated!\n";
+    //if the amount is below zero the functions returns 0 else it returns the input
     if(depositAmount < 0){
         std::cout << "The balnce to deposit is not vaid.\n";
         return 0;
     }
     return depositAmount;
 }
+
+//WITHDRAW
 double withdraw(double balance){
     double withdrawAmount = 0;
 
+    //user inputs an amount to withdraw
     std::cout << "Enter a balance to withdraw: $";
     std::cin >> withdrawAmount;
+    //if amount is higher then the balance or below 0 the function returns 0 else it returns the withdrawel amount
     if (withdrawAmount > balance || withdrawAmount < 0)
     {
         std::cout << "The balance to withdraw is to high or low, try a lower one.\n";
