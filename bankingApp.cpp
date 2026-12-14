@@ -24,6 +24,9 @@ int main(){
         std::cout << "4 - Exit\n";
         std::cin >> choice;
 
+        std::cin.clear();
+        fflush(stdin);
+
         //switch to navigate depending on user input
         switch(choice){
             case 1:
