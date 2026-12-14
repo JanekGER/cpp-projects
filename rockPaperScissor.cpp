@@ -3,7 +3,7 @@
 
 char getPlayerChoice();
 char getComputerChoice();
-void showChoice(char choicePlayer, char choiceComputer);
+void showChoice(char choice);
 void chooseWinner(char player, char computer);
 
 int main(){
@@ -16,7 +16,12 @@ int main(){
     player = getPlayerChoice();
     computer = getComputerChoice();
 
-    showChoice(player, computer);
+    std::cout << "Your choice: ";
+    showChoice(player);
+    
+    std::cout << "Computers choice: ";
+    showChoice(computer);
+
     chooseWinner(player, computer);
 
     return 0;
@@ -53,32 +58,19 @@ char getComputerChoice(){
     }
     return 0;
 }
-void showChoice(char choicePlayer, char choiceComputer){
-    switch (choicePlayer)
+void showChoice(char choice){
+    switch (choice)
     {
     case 'r':
-        std::cout << "You chose Rock\n";
+        std::cout << "Rock\n";
         break;
     case 's': 
-        std::cout << "You chose Scissors\n";
+        std::cout << "Scissors\n";
         break;
     case 'p':
-        std::cout << "You chose Paper\n";
+        std::cout << "Paper\n";
         break;
     }
-    switch (choiceComputer)
-    {
-    case 'r':
-        std::cout << "The computer chose Rock!\n";
-        break;
-    case 's':
-        std::cout << "The computer chose scissors!\n";
-        break;
-    case 'p':
-        std::cout << "The computer chose paper!\n";
-        break;
-    }
-
 }
 void chooseWinner(char player, char computer){
     if (player == computer){
