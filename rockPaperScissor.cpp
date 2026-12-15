@@ -83,3 +83,4 @@ void chooseWinner(char player, char computer){
         std::cout << "The computer won!\n";
     }
 }
+//everything for gh streak lol
